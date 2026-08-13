@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Contenido XML -->
+<amigo>
+    <nombre>Cesar<!--Contenido--></nombre>
+    <nombre>Angel</nombre><!--Elemento hijo-->
+</amigo><!--Elemento raiz-->

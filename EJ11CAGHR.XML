@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Atributos XML-->
+<person age = "22" city = "Madrid" active = "true">
+    Cesar<!--Contenido-->
+</person><!--Elemento raiz-->

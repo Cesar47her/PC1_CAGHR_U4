@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML estandariza los datos para que cualquier
+sistema pueda entenderlos -->
+<factura>
+    <fecha>15/05/2024</fecha>
+    <cliente>
+        <nombre>Cesar Hernandez<!--Contenido--></nombre>
+        <id>CLT-029</id>
+    </cliente>
+    <total>1250.00</total><!--Elemento hijo-->
+</factura><!--Elemento raiz-->

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- La etiqueta <marca> permite filtrar y mostrar
+    solo las marcas que el usuario prefiere -->
+<productos>
+    <producto>
+        <id>29</id>
+        <marca>Nike</marca>
+        <categoria>Camisetas</categoria>
+        <precio>199.00</precio>
+    </producto>
+    <producto>
+        <id>29</id>
+        <marca>Adidas</marca>
+        <categoria>Sudaderas<!--Contenido--></categoria>
+        <precio>299.00</precio>
+    </producto><!--Elemento hijo-->
+</productos><!--Elemento raiz-->

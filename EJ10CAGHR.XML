@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Elementos XML -->
+<ListaInvitacion>
+    <familia>
+        <tia>
+            <nombre>Cesar</nombre>
+            <nombre>Angel<!--Contenido--></nombre>
+        </tia>
+    </familia><!--Elemento hijos-->
+</ListaInvitacion><!--Elemento raiz-->

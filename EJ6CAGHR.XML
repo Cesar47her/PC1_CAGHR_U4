@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Con estas etiquetas (parrafo, lista, encabezado, etc.)
+    el software puede generar versiones para imprimir
+    publicar en al web, PDF,eBook y mas -->
+<documento>
+    <encabezado>Guia de Instalacion</encabezado>
+    <parrafo>Este es un parrafo de ejemplo 
+        que explica un paso del porceso</parrafo>
+    <lista numerada ="si">
+        <item>Paso 1: Conectar el equipo.<!--Contenido--></item>
+        <item>Paso 2: Configurar la red.</item>
+        <item>Paso 3: Verificar la conexion.</item>
+    </lista><!--Elemento hijo-->
+</documento><!--Elemento raiz-->

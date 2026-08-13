@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Esquema XML -->
+<categoria nombre = "Tecnologia">
+    <libro titulo = " Learning Amazon Web Services"
+            autor = "Cesar Hernandez">
+        <precio>20 USD<!--Contenido--></precio>    
+    </libro><!--Elemento hijo-->
+</categoria><!--Elemento raiz-->

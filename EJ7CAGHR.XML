@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desde cualquier lenguaje comparible, puedes 
+    cargar este XML, modificarlo y guardarlo
+    facilmente -->
+<usuario>
+    <id>29</id>
+    <nombre>Cesar Hernandez</nombre>
+    <email>cesarhernandez@emilianisomascos.edu.gt<!--Contenido--></email>
+    <activo>true</activo><!--Elemento hijo-->
+</usuario><!--Elemento raiz-->
